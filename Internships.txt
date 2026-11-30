@@ -1,0 +1,16 @@
+Intern_ID, Name, Company, City, Stipend, Joining_Date
+1, George Mathews, Microsoft, Pune, 50000, 2023-05-10
+2, Abhay Pal, Google, Mumbai, 55000, 2023-05-07
+3, Neena Patel, Microsoft, Pune, 47000, 2023-05-05
+4, Vikram Singh, Amazon, Bengaluru, 48000, 2023-05-02
+5, Parvati Shinde, Amazon, Pune, 47000, 2023-05-09
+6, Rita Gupta, Microsoft, Mumbai, 50000, 2023-05-10
+7, Ahmed Khan, Microsoft, Bengaluru, 50000, 2023-05-10
+8, Shivani Roy, Amazon, Chennai, 55000, 2023-05-07
+9, Angelica Thomas, Google, Pune, 47000, 2023-05-08
+10, Aryan Chopra, Microsoft, Chennai, 45000, 2023-05-02
+11, Mustafa Khan, Amazon, Chennai, 40000, 2023-05-01
+12, Ananya Kapoor, Google, Mumbai, 55000, 2023-05-01
+13, Maneesha Patel, Google, Mumbai, 52000, 2023-05-03
+14, Sunita Jadhav, Google, Bengaluru, 60000, 2023-05-04
+15, Rajkumar Yadav, Amazon, Bengaluru, 61000, 2023-05-06
